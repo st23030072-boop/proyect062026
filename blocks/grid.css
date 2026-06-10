@@ -1,0 +1,9 @@
+body{
+    display: flex;
+    justify-content: center;
+}
+.grid{
+    width: 1200px;
+    height: 100vh;
+    background-color: cyan;
+}
